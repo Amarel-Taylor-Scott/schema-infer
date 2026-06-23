@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "schema-infer"
+version = "0.1.0"
+description = "Infer a JSON Schema (draft 2020-12) from JSON/JSONL samples — required vs optional, type unions, nested objects, formats, enums — plus a built-in validator. Pure stdlib."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Amarel Taylor Scott", email = "amarel.taylor.s@gmail.com" }]
+keywords = ["json-schema", "json", "jsonl", "schema", "validation", "structured-output", "data-contract", "cli"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries",
+    "Topic :: Utilities",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Amarel-Taylor-Scott/schema-infer"
+Repository = "https://github.com/Amarel-Taylor-Scott/schema-infer"
+Issues = "https://github.com/Amarel-Taylor-Scott/schema-infer/issues"
+
+[project.scripts]
+schema-infer = "schema_infer.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools]
+packages = ["schema_infer"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

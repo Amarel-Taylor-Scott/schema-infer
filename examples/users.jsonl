@@ -1,0 +1,3 @@
+{"id": 1, "name": "Alice", "email": "alice@example.com", "role": "admin", "active": true, "tags": ["a", "b"]}
+{"id": 2, "name": "Bob", "email": "bob@example.com", "role": "user", "active": false, "tags": []}
+{"id": 3, "name": "Carol", "email": "carol@example.com", "role": "user", "active": true, "tags": ["c"], "manager": "Alice"}
