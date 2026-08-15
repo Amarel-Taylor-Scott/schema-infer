@@ -1,0 +1,153 @@
+[
+  {
+    "inputs": {
+      "samples": [
+        {
+          "active": true,
+          "email": "ada@example.com",
+          "id": 1,
+          "name": "ada",
+          "role": "admin",
+          "tags": [
+            "core"
+          ]
+        },
+        {
+          "active": false,
+          "email": "bob@example.com",
+          "id": 2,
+          "manager": "ada",
+          "name": "bob",
+          "role": "member",
+          "tags": [
+            "beta",
+            "eu"
+          ]
+        },
+        {
+          "active": true,
+          "email": "eve@example.com",
+          "id": 3,
+          "name": "eve",
+          "role": "guest",
+          "tags": []
+        }
+      ]
+    },
+    "parameters": {
+      "title": "User"
+    },
+    "expect": {
+      "schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "title": "User",
+        "type": "object",
+        "properties": {
+          "active": {
+            "type": "boolean"
+          },
+          "email": {
+            "type": "string",
+            "format": "email"
+          },
+          "id": {
+            "type": "integer"
+          },
+          "name": {
+            "type": "string"
+          },
+          "role": {
+            "type": "string"
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "manager": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "active",
+          "email",
+          "id",
+          "name",
+          "role",
+          "tags"
+        ]
+      }
+    }
+  },
+  {
+    "inputs": {
+      "samples": [
+        {
+          "n": 1
+        },
+        {
+          "n": 2.5
+        },
+        {
+          "n": null
+        }
+      ]
+    },
+    "parameters": {
+      "add_schema_uri": false
+    },
+    "expect": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "n": {
+            "type": [
+              "null",
+              "number"
+            ]
+          }
+        },
+        "required": [
+          "n"
+        ]
+      }
+    }
+  },
+  {
+    "inputs": {
+      "samples": [
+        {
+          "role": "a"
+        },
+        {
+          "role": "b"
+        },
+        {
+          "role": "a"
+        }
+      ]
+    },
+    "parameters": {
+      "add_schema_uri": false,
+      "infer_enums": true
+    },
+    "expect": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "role": {
+            "type": "string",
+            "enum": [
+              "a",
+              "b"
+            ]
+          }
+        },
+        "required": [
+          "role"
+        ]
+      }
+    }
+  }
+]

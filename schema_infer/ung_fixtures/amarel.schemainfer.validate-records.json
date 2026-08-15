@@ -1,0 +1,90 @@
+[
+  {
+    "inputs": {
+      "records": [
+        {
+          "id": 1,
+          "name": "ok"
+        },
+        {
+          "id": "bad",
+          "name": "x"
+        },
+        {
+          "name": "missing-id"
+        }
+      ],
+      "schema": {
+        "properties": {
+          "id": {
+            "type": "integer"
+          },
+          "name": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "name"
+        ],
+        "type": "object"
+      }
+    },
+    "parameters": {},
+    "expect": {
+      "verdict": {
+        "valid": false,
+        "checked": 3,
+        "failed": 2,
+        "failures": [
+          {
+            "index": 1,
+            "errors": [
+              "id: expected type ['integer'], got str"
+            ]
+          },
+          {
+            "index": 2,
+            "errors": [
+              "<root>: missing required property 'id'"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "inputs": {
+      "records": [
+        {
+          "id": 7,
+          "name": "fine"
+        }
+      ],
+      "schema": {
+        "properties": {
+          "id": {
+            "type": "integer"
+          },
+          "name": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "name"
+        ],
+        "type": "object"
+      }
+    },
+    "parameters": {},
+    "expect": {
+      "verdict": {
+        "valid": true,
+        "checked": 1,
+        "failed": 0,
+        "failures": []
+      }
+    }
+  }
+]
