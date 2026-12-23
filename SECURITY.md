@@ -8,5 +8,5 @@ the standard-library `json` module and never executes input data.
 
 ## Reporting
 
-Email **amarel.taylor.s@gmail.com** for any security concern rather than opening a public
+Use [GitHub's private report form](https://github.com/Amarel-Taylor-Scott/schema-infer/security/advisories/new) for any security concern rather than opening a public
 issue.
