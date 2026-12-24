@@ -1,0 +1,32 @@
+# schema-infer
+
+> Infer a JSON Schema (draft 2020-12) from JSON/JSONL samples: required vs optional, type unions, formats, enums: plus a built-in validator. Pure stdlib. Infer a JSON Schema (draft 2020-12) from one or more JSON / JSONL samples, then validate data against it. Pure standard library, no dependencies.
+
+## Start here
+
+- [README](https://github.com/Amarel-Taylor-Scott/schema-infer/blob/main/README.md): what it is and how to use it
+
+## On the front page
+
+- [Why](https://github.com/Amarel-Taylor-Scott/schema-infer/blob/main/README.md#why): LLM structured outputs / function-calling. Capture a few good model responses, infer the schema, and use it to constrain or validate future calls; Data contracts.
+- [Install](https://github.com/Amarel-Taylor-Scott/schema-infer/blob/main/README.md#install): (Or copy the schema_infer/ package, it has no dependencies.)
+- [infer](https://github.com/Amarel-Taylor-Scott/schema-infer/blob/main/README.md#infer): A top-level JSON array is treated as a list of samples by default (the common case: [{...}, {...}]). Use --wrap when the array itself is the thing you want a schema for.
+- [check](https://github.com/Amarel-Taylor-Scott/schema-infer/blob/main/README.md#check): A small built-in validator, handy for a zero-dependency "does this still match?" gate in CI:
+- [Notes & limits](https://github.com/Amarel-Taylor-Scott/schema-infer/blob/main/README.md#notes--limits): --enum is opt-in for a reason. On a handful of samples it will happily turn a name field into an enum of the three names it saw; The built-in check validator is a subset of JSON
+
+## Parts
+
+- [schema_infer/__init__.py](https://github.com/Amarel-Taylor-Scott/schema-infer/blob/main/schema_infer/__init__.py): schema-infer, infer a JSON Schema from JSON/JSONL samples (pure stdlib). File schema_infer/__init__.py.
+- [cli.py](https://github.com/Amarel-Taylor-Scott/schema-infer/blob/main/schema_infer/cli.py): schema-infer CLI, infer a JSON Schema from samples, or check data against one. File schema_infer/cli.py.
+- [infer.py](https://github.com/Amarel-Taylor-Scott/schema-infer/blob/main/schema_infer/infer.py): Infer a JSON Schema (draft 2020-12) from one or more JSON samples. File schema_infer/infer.py.
+- [ung_nodes.py](https://github.com/Amarel-Taylor-Scott/schema-infer/blob/main/schema_infer/ung_nodes.py): UNG node adapters for schema-infer, JSON samples in, JSON Schema out, plus validation. File schema_infer/ung_nodes.py.
+- [validate.py](https://github.com/Amarel-Taylor-Scott/schema-infer/blob/main/schema_infer/validate.py): A small, dependency-free JSON Schema validator. File schema_infer/validate.py.
+
+## Data and settings
+
+- [users.jsonl](https://github.com/Amarel-Taylor-Scott/schema-infer/blob/main/examples/users.jsonl): Data file examples/users.jsonl of schema-infer. 3 lines. Fields: id, name, email, role, active, tags.
+
+## As data
+
+- [graph/items.jsonl](https://github.com/Amarel-Taylor-Scott/schema-infer/blob/main/graph/items.jsonl): everything above, one JSON object a line
+- [graph/connections.jsonl](https://github.com/Amarel-Taylor-Scott/schema-infer/blob/main/graph/connections.jsonl): what belongs to what

@@ -1,0 +1,14 @@
+{"from": "github:Amarel-Taylor-Scott/schema-infer/README.md#check", "to": "github:Amarel-Taylor-Scott/schema-infer", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/schema-infer/README.md#infer", "to": "github:Amarel-Taylor-Scott/schema-infer", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/schema-infer/README.md#install", "to": "github:Amarel-Taylor-Scott/schema-infer", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/schema-infer/README.md#notes--limits", "to": "github:Amarel-Taylor-Scott/schema-infer", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/schema-infer/README.md#why", "to": "github:Amarel-Taylor-Scott/schema-infer", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/schema-infer/examples", "to": "github:Amarel-Taylor-Scott/schema-infer", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/schema-infer/examples/users.jsonl", "to": "github:Amarel-Taylor-Scott/schema-infer", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/schema-infer/schema_infer", "to": "github:Amarel-Taylor-Scott/schema-infer", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/schema-infer/schema_infer/__init__.py", "to": "github:Amarel-Taylor-Scott/schema-infer", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/schema-infer/schema_infer/cli.py", "to": "github:Amarel-Taylor-Scott/schema-infer", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/schema-infer/schema_infer/infer.py", "to": "github:Amarel-Taylor-Scott/schema-infer", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/schema-infer/schema_infer/ung_nodes.py", "to": "github:Amarel-Taylor-Scott/schema-infer", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/schema-infer/schema_infer/validate.py", "to": "github:Amarel-Taylor-Scott/schema-infer", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/schema-infer/tests", "to": "github:Amarel-Taylor-Scott/schema-infer", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
